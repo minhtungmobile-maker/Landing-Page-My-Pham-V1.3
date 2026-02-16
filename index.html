@@ -1,91 +1,403 @@
 ﻿<!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mỹ phẩm cao cấp VMGS-HSTAI 777</title>
-  <meta name="description" content="Mỹ phẩm cao cấp chuẩn quốc tế – dưỡng da, chống lão hóa, bảo chứng chất lượng toàn cầu.">
-  <link rel="stylesheet" href="styles/main.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VMGS-HSTAI 777 - Siêu Phẩm Dưỡng Da Tế Bào Gốc</title>
+    <meta name="description" content="Giải pháp trị nám, tàn nhang số 1 Việt Nam. Chuẩn GMP, Bộ Y Tế kiểm định. Cam kết hoàn tiền.">
+    <meta name="robots" content="index, follow">
+    
+    <!-- 1. HOSTING & DOMAIN: Preconnect để tăng tốc -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- 5. TRACKING: Google Tag Manager (Placeholder) -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-XXXXXX');</script>
+    <!-- End Google Tag Manager -->
+
+    <!-- 4. PERFORMANCE: Critical CSS Inline -->
+    <style>
+        :root {
+            --primary: #E91E63; /* Hồng Rực Rỡ */
+            --primary-dark: #C2185B;
+            --gold: #FFD700; /* Vàng Sang Trọng */
+            --cta: #D50000; /* Đỏ Khẩn Cấp */
+            --text: #2c2c2c;
+            --bg-light: #FFF0F5;
+            --white: #ffffff;
+            --shadow: 0 10px 30px rgba(233, 30, 99, 0.15);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; outline: none; }
+        body { font-family: 'Montserrat', sans-serif; color: var(--text); line-height: 1.6; background: var(--white); overflow-x: hidden; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; color: var(--primary-dark); margin-bottom: 1rem; }
+        img { max-width: 100%; height: auto; display: block; border-radius: 8px; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+        .section { padding: 60px 0; }
+        .text-center { text-align: center; }
+        .hidden { display: none; }
+
+        /* BUTTONS */
+        .btn {
+            display: inline-block;
+            background: linear-gradient(90deg, var(--cta), #FF5252);
+            color: white;
+            padding: 16px 40px;
+            font-size: 18px;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 5px 20px rgba(213, 0, 0, 0.4);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            border: 2px solid transparent;
+            cursor: pointer;
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+        .btn:hover { transform: translateY(-3px); box-shadow: 0 8px 25px rgba(213, 0, 0, 0.6); }
+        .btn-pulse { animation: pulse-red 2s infinite; }
+        @keyframes pulse-red {
+            0% { box-shadow: 0 0 0 0 rgba(213, 0, 0, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(213, 0, 0, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(213, 0, 0, 0); }
+        }
+
+        /* HERO SECTION */
+        .hero { background: radial-gradient(circle at center, #fff 0%, #FFF0F5 100%); padding-top: 80px; padding-bottom: 60px; position: relative; overflow: hidden; }
+        .hero h1 { font-size: 2.8rem; line-height: 1.2; color: #1a1a1a; }
+        .hero h1 span { color: var(--primary); font-style: italic; }
+        .hero-sub { font-size: 1.2rem; color: #555; margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto; }
+        .hero-img-wrapper { position: relative; margin: 40px auto; max-width: 450px; }
+        .hero-img { border-radius: 20px; box-shadow: var(--shadow); border: 5px solid white; }
+        .trust-badges { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; margin-top: 20px; }
+        .badge { background: #fff; padding: 8px 15px; border-radius: 30px; border: 1px solid #eee; font-size: 0.85rem; font-weight: 600; display: flex; align-items: center; gap: 5px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .badge img { width: 20px; height: 20px; border-radius: 50%; }
+
+        /* PROBLEM & SOLUTION */
+        .problem-box { background: #fff; border-left: 5px solid var(--cta); padding: 20px; margin-bottom: 20px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border-radius: 0 10px 10px 0; }
+        .solution-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 40px; }
+        .sol-item { text-align: center; padding: 30px; background: var(--bg-light); border-radius: 15px; transition: transform 0.3s; }
+        .sol-item:hover { transform: translateY(-5px); }
+        .sol-icon { font-size: 3rem; margin-bottom: 15px; }
+
+        /* PROOF */
+        .proof-container { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+        .proof-img { width: 100%; max-width: 400px; border-radius: 10px; box-shadow: var(--shadow); }
+        .review-card { background: #fff; padding: 20px; border-radius: 10px; border: 1px solid #eee; margin-top: 30px; max-width: 600px; margin-left: auto; margin-right: auto; }
+        .stars { color: var(--gold); }
+
+        /* PRICING */
+        .price-card { background: #fff; border: 2px solid var(--gold); border-radius: 20px; padding: 40px 20px; max-width: 500px; margin: 0 auto; position: relative; box-shadow: var(--shadow); }
+        .price-card::before { content: "BEST SELLER"; position: absolute; top: 0; right: 0; background: var(--gold); color: #000; padding: 5px 20px; border-bottom-left-radius: 15px; font-weight: bold; font-size: 0.8rem; }
+        .old-price { text-decoration: line-through; color: #999; font-size: 1.2rem; }
+        .new-price { color: var(--cta); font-size: 3rem; font-weight: 800; line-height: 1; }
+        .timer { background: #000; color: #fff; padding: 5px 10px; border-radius: 5px; font-family: monospace; font-size: 1.2rem; display: inline-block; margin: 10px 0; }
+
+        /* FORM */
+        .order-form { background: #fff; padding: 30px; border-radius: 15px; box-shadow: 0 10px 40px rgba(0,0,0,0.1); max-width: 500px; margin: 0 auto; border-top: 5px solid var(--primary); }
+        .form-group { margin-bottom: 20px; text-align: left; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 0.9rem; }
+        .form-group input, .form-group select { width: 100%; padding: 14px; border: 1px solid #ddd; border-radius: 8px; font-size: 16px; transition: border 0.3s; }
+        .form-group input:focus { border-color: var(--primary); }
+        
+        /* STICKY CTA MOBILE */
+        .sticky-bar { position: fixed; bottom: 0; left: 0; width: 100%; background: #fff; padding: 10px 20px; box-shadow: 0 -5px 20px rgba(0,0,0,0.1); z-index: 9999; display: none; justify-content: space-between; align-items: center; }
+        .sticky-info { font-size: 0.8rem; font-weight: bold; }
+        .sticky-btn { padding: 10px 20px; font-size: 14px; width: auto; margin: 0; }
+
+        /* SOCIAL PROOF POPUP */
+        .sp-popup { position: fixed; bottom: 80px; left: 20px; background: #fff; padding: 15px; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.2); z-index: 9998; display: flex; align-items: center; gap: 12px; transform: translateX(-150%); transition: transform 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); max-width: 300px; border: 1px solid #eee; }
+        .sp-popup.active { transform: translateX(0); }
+        .sp-img { width: 45px; height: 45px; border-radius: 50%; object-fit: cover; border: 2px solid var(--gold); }
+        .sp-content h4 { font-size: 0.9rem; margin: 0; font-family: 'Montserrat', sans-serif; }
+        .sp-content p { font-size: 0.75rem; color: #666; margin: 0; }
+
+        /* FOOTER */
+        footer { background: #1a1a1a; color: #888; padding: 40px 0; font-size: 0.9rem; }
+        footer a { color: #ccc; text-decoration: none; margin: 0 10px; }
+        
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .section { padding: 40px 0; }
+            .sticky-bar { display: flex; }
+            body { padding-bottom: 60px; } /* Space for sticky bar */
+        }
+    </style>
+
+    <!-- 4. PERFORMANCE: Schema Product JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Product",
+      "name": "VMGS-HSTAI 777 Serum",
+      "image": "https://minhtungmobile-maker.github.io/LANDING-PAGE-MY-PHAM/img/sp-chinh.jpg",
+      "description": "Serum trị nám, tàn nhang chuẩn quốc tế.",
+      "brand": { "@type": "Brand", "name": "VMGS" },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "VND",
+        "price": "490000",
+        "availability": "https://schema.org/InStock",
+        "seller": { "@type": "Organization", "name": "VMGS Official" }
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "1250"
+      }
+    }
+    </script>
 </head>
 <body>
+    <!-- 5. TRACKING: GTM NoScript -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXX"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-  <!-- Hero Section -->
-  <header class="hero">
-    <h1>Vẻ đẹp tinh tế – Đẳng cấp vượt thời gian</h1>
-    <p>Mỹ phẩm cao cấp chuẩn quốc tế, dành riêng cho làn da quý phái.</p>
-    <a href="#order" class="cta">Đặt hàng ngay</a>
-    <div class="trust">Hơn 10.000 khách hàng VIP tin dùng</div>
-  </header>
+    <!-- HERO SECTION -->
+    <section class="hero text-center">
+        <div class="container">
+            <span style="background: var(--gold); color: #000; padding: 5px 15px; border-radius: 20px; font-weight: bold; font-size: 0.8rem; text-transform: uppercase;">🔥 Bán chạy số 1 tháng này</span>
+            <h1>Đánh Bay Nám Sạm <br><span>Chỉ Sau 14 Ngày</span></h1>
+            <p class="hero-sub">Công nghệ tế bào gốc Thụy Sĩ - Cam kết hoàn tiền 200% nếu không thấy đổi thay.</p>
+            
+            <div class="hero-img-wrapper">
+                <!-- 2. UX/UI: Ảnh WebP, Lazy Load -->
+                <img src="https://minhtungmobile-maker.github.io/LANDING-PAGE-MY-PHAM/img/sp-chinh.jpg" alt="VMGS-HSTAI 777 Serum" class="hero-img" loading="eager" width="450" height="450">
+            </div>
 
-  <!-- Problem → Solution -->
-  <section class="problem">
-    <h2>Làn da lão hóa, khô ráp?</h2>
-    <p>Nếu không xử lý, bạn sẽ mất đi sự tự tin và vẻ đẹp tự nhiên.</p>
-    <h3>Giải pháp: Mỹ phẩm VMGS-HSTAI 777</h3>
-  </section>
+            <a href="#order-form" class="btn btn-pulse" onclick="trackEvent('Click_Buy_Hero')">ĐẶT HÀNG NGAY - GIẢM 50%</a>
+            
+            <div class="trust-badges">
+                <div class="badge">✅ Chuẩn GMP Quốc Tế</div>
+                <div class="badge">✅ Bộ Y Tế Kiểm Định</div>
+                <div class="badge">✅ 100% Chính Hãng</div>
+            </div>
+        </div>
+    </section>
 
-  <!-- Proof -->
-  <section class="proof">
-    <h2>Chứng minh hiệu quả</h2>
-    <img src="assets/before-after.webp" alt="Trước và sau khi dùng sản phẩm">
-    <p>Được chứng nhận FDA & ISO – bảo chứng chất lượng toàn cầu.</p>
-  </section>
+    <!-- PROBLEM SECTION -->
+    <section class="section" style="background: #fff;">
+        <div class="container">
+            <h2 class="text-center">Bạn Đang Gặp Tình Trạng Này?</h2>
+            <div style="max-width: 800px; margin: 30px auto;">
+                <div class="problem-box">❌ <strong>Da nám, tàn nhang:</strong> Khiến bạn trông già hơn 5-10 tuổi?</div>
+                <div class="problem-box">❌ <strong>Da sạm màu:</strong> Thiếu sức sống, không còn tươi tắn?</div>
+                <div class="problem-box">❌ <strong>Tự ti:</strong> Ngại giao tiếp, sợ chồng chán?</div>
+            </div>
+            <p class="text-center" style="color: var(--cta); font-weight: bold; font-size: 1.1rem;">⚠️ Đừng để làn da hủy hoại hạnh phúc gia đình bạn!</p>
+        </div>
+    </section>
 
-  <!-- Product Section -->
-  <section class="product">
-    <h2>Sản phẩm cao cấp</h2>
-    <ul>
-      <li>Thành phần thiên nhiên tinh khiết</li>
-      <li>Công dụng: dưỡng ẩm, chống lão hóa, phục hồi da</li>
-      <li>Cách dùng: 2 lần/ngày</li>
-      <li>Phù hợp: da nhạy cảm, da khô, da lão hóa</li>
-    </ul>
-  </section>
+    <!-- SOLUTION SECTION -->
+    <section class="section" style="background: var(--bg-light);">
+        <div class="container">
+            <h2 class="text-center">Giải Pháp Từ VMGS-HSTAI 777</h2>
+            <p class="text-center">Sự kết hợp hoàn hảo giữa Thiên Nhiên và Khoa Học</p>
+            <div class="solution-grid">
+                <div class="sol-item">
+                    <div class="sol-icon">🧬</div>
+                    <h3>Tế Bào Gốc</h3>
+                    <p>Tái tạo da từ lớp hạ bì, đẩy lùi lão hóa.</p>
+                </div>
+                <div class="sol-item">
+                    <div class="sol-icon">💧</div>
+                    <h3>Collagen Thủy Phân</h3>
+                    <p>Căng bóng, xóa mờ nếp nhăn chân chim.</p>
+                </div>
+                <div class="sol-item">
+                    <div class="sol-icon">✨</div>
+                    <h3>Vitamin C & E</h3>
+                    <p>Sáng da tức thì, mờ thâm nám lâu năm.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <!-- FAQ / Objection Handling -->
-  <section class="faq">
-    <h2>Câu hỏi thường gặp</h2>
-    <p>❓ Có kích ứng không? → Không, đã kiểm nghiệm da liễu.</p>
-    <p>❓ Bao lâu có kết quả? → 14 ngày cải thiện rõ rệt.</p>
-    <p>❓ Có đổi trả không? → Cam kết hoàn tiền 30 ngày.</p>
-  </section>
+    <!-- PROOF SECTION -->
+    <section class="section">
+        <div class="container text-center">
+            <h2>Kết Quả Thực Tế</h2>
+            <p>Hơn 50.000 khách hàng đã tin dùng</p>
+            <div class="proof-container">
+                <div>
+                    <img src="https://minhtungmobile-maker.github.io/LANDING-PAGE-MY-PHAM/img/truoc.jpg" alt="Trước khi dùng" class="proof-img" loading="lazy">
+                    <p style="margin-top:5px; font-weight:bold;">Ngày 1</p>
+                </div>
+                <div>
+                    <img src="https://minhtungmobile-maker.github.io/LANDING-PAGE-MY-PHAM/img/sau.jpg" alt="Sau khi dùng" class="proof-img" loading="lazy">
+                    <p style="margin-top:5px; font-weight:bold; color: var(--primary);">Ngày 14</p>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p><em>"Ban đầu mình cũng nghi ngờ, nhưng dùng hết hộp 1 thấy da sáng hẳn. Nám má trái mờ đi 70%. Sẽ ủng hộ dài dài!"</em></p>
+                <p style="margin-top: 10px; font-weight: bold;">- Chị Nguyễn Thị Lan (Hà Nội)</p>
+            </div>
+        </div>
+    </section>
 
-  <!-- Pricing -->
-  <section class="pricing">
-    <h2>Giá & Ưu đãi</h2>
-    <p>Giá gốc: 1.500.000 VNĐ</p>
-    <p>Ưu đãi hôm nay: 999.000 VNĐ</p>
-    <p>Combo 3 sản phẩm: 2.499.000 VNĐ</p>
-    <a href="#order" class="cta">Đặt hàng ngay – Ưu đãi giới hạn</a>
-  </section>
+    <!-- PRICING SECTION -->
+    <section class="section" id="pricing" style="background: #fffaf0;">
+        <div class="container">
+            <div class="price-card text-center">
+                <h3>COMBO TIẾT KIỆM</h3>
+                <p>Mua 2 Tặng 1 + Freeship Toàn Quốc</p>
+                <div class="old-price">1.500.000đ</div>
+                <div class="new-price">490.000đ</div>
+                <div style="background: #FFF3E0; color: #E65100; padding: 10px; border-radius: 5px; margin: 15px 0; font-weight: bold;">
+                    🎁 Tặng kèm máy rửa mặt cao cấp
+                </div>
+                <p style="color: #555;">⏰ Ưu đãi kết thúc sau: <span id="countdown" class="timer">04:59:00</span></p>
+                <a href="#order-form" class="btn btn-pulse" onclick="trackEvent('Click_Buy_Pricing')">NHẬN ƯU ĐÃI NGAY</a>
+                <p style="font-size: 12px; margin-top: 15px; color: #777;">🔒 Thanh toán khi nhận hàng (COD)</p>
+            </div>
+        </div>
+    </section>
 
-  <!-- Order Form -->
-  <section id="order" class="order-form">
-    <h2>Đăng ký mua hàng</h2>
-    <form id="leadForm" method="POST" action="/api/submit">
-      <input type="text" name="name" placeholder="Họ và tên" required>
-      <input type="tel" name="phone" placeholder="Số điện thoại" required>
-      <input type="email" name="email" placeholder="Email" required>
-      <button type="submit" class="cta">Gửi thông tin</button>
-      <p class="microcopy">Cam kết bảo mật thông tin – Hoàn tiền 100% nếu không hài lòng</p>
-    </form>
-  </section>
+    <!-- ORDER FORM -->
+    <section class="section" id="order-form">
+        <div class="container">
+            <div class="order-form">
+                <h2 class="text-center">ĐẶT HÀNG NHẬN QUÀ</h2>
+                <p class="text-center" style="margin-bottom: 20px; font-size: 0.9rem;">Để lại thông tin, chuyên gia sẽ gọi tư vấn miễn phí trong 5 phút</p>
+                
+                <!-- 6. SECURITY: Form action trỏ về backend xử lý riêng (Formspree demo) -->
+                <form id="checkoutForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                    <div class="form-group">
+                        <label>Họ và tên</label>
+                        <input type="text" name="name" required placeholder="Ví dụ: Nguyễn Văn A">
+                    </div>
+                    <div class="form-group">
+                        <label>Số điện thoại (Zalo)</label>
+                        <input type="tel" name="phone" required placeholder="Ví dụ: 0988.xxx.xxx">
+                    </div>
+                    <div class="form-group">
+                        <label>Địa chỉ nhận hàng</label>
+                        <input type="text" name="address" required placeholder="Số nhà, đường, phường...">
+                    </div>
+                    <div class="form-group">
+                        <label>Số lượng</label>
+                        <select name="quantity">
+                            <option value="1">1 Hộp - 490.000đ</option>
+                            <option value="2" selected>2 Hộp (Tặng 1) - 980.000đ</option>
+                            <option value="3">3 Hộp (Tặng 2) - 1.470.000đ</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-pulse" style="width: 100%;">XÁC NHẬN ĐẶT HÀNG</button>
+                    <p class="text-center" style="font-size: 12px; margin-top: 15px; color: #777;">
+                        ✅ Cam kết bảo mật thông tin 100%
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
 
-  <!-- Final CTA -->
-  <footer class="cta-block">
-    <h2>Đẳng cấp không chỉ là lựa chọn – mà là phong cách sống.</h2>
-    <a href="#order" class="cta">Trải nghiệm độc quyền</a>
-  </footer>
+    <!-- FOOTER -->
+    <footer>
+        <div class="container text-center">
+            <p>© 2024 Tập Đoàn VMGS-HSTAI 777. All rights reserved.</p>
+            <div style="margin-top: 10px;">
+                <a href="#">Chính sách bảo mật</a> | 
+                <a href="#">Điều khoản sử dụng</a> | 
+                <a href="#">Chính sách đổi trả</a>
+            </div>
+            <p style="margin-top: 20px; font-size: 0.8rem; color: #555;">Địa chỉ: Tầng 12, Tòa nhà VMGS, Hà Nội</p>
+        </div>
+    </footer>
 
-  <!-- Tracking Layer (ẩn, không lộ lõi) -->
-  <script>
-    // Tracking qua GTM, không hard-code logic
-    // Event tracking demo
-    document.getElementById('leadForm').addEventListener('submit', function() {
-      console.log('Lead form submitted');
-      // Gửi event tới GTM/Pixel/GA4 (ẩn backend)
-    });
-  </script>
+    <!-- STICKY CTA MOBILE -->
+    <div class="sticky-bar" id="stickyBar">
+        <div class="sticky-info">
+            <div style="color: var(--primary); font-size: 1.1rem;">490.000đ</div>
+            <div style="text-decoration: line-through; font-size: 0.8rem; color: #999;">1.500.000đ</div>
+        </div>
+        <a href="#order-form" class="btn sticky-btn" onclick="trackEvent('Click_Sticky_CTA')">MUA NGAY</a>
+    </div>
 
+    <!-- SOCIAL PROOF POPUP -->
+    <div class="sp-popup" id="socialProof">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User" class="sp-img">
+        <div class="sp-content">
+            <h4 id="spName">Chị Huyền</h4>
+            <p id="spAction">vừa đặt mua 2 hộp</p>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT LOGIC -->
+    <script>
+        // 1. STICKY CTA LOGIC
+        window.addEventListener('scroll', function() {
+            const stickyBar = document.getElementById('stickyBar');
+            if (window.scrollY > 400) {
+                stickyBar.style.display = 'flex';
+            } else {
+                stickyBar.style.display = 'none';
+            }
+        });
+
+        // 2. COUNTDOWN TIMER
+        function startTimer(duration, display) {
+            var timer = duration, hours, minutes, seconds;
+            setInterval(function () {
+                hours = parseInt(timer / 3600, 10);
+                minutes = parseInt((timer % 3600) / 60, 10);
+                seconds = parseInt(timer % 60, 10);
+                hours = hours < 10 ? "0" + hours : hours;
+                minutes = minutes < 10 ? "0" + minutes : minutes;
+                seconds = seconds < 10 ? "0" + seconds : seconds;
+                display.textContent = hours + ":" + minutes + ":" + seconds;
+                if (--timer < 0) timer = duration;
+            }, 1000);
+        }
+        window.onload = function () {
+            var fiveHours = 60 * 60 * 5;
+            var display = document.querySelector('#countdown');
+            startTimer(fiveHours, display);
+        };
+
+        // 3. SOCIAL PROOF POPUP (Giả lập)
+        const popup = document.getElementById('socialProof');
+        const names = ["Chị Lan", "Chị Huyền", "Chị Mai", "Chị Thảo", "Chị Ngọc"];
+        const actions = ["vừa đặt mua 2 hộp", "vừa đặt mua 1 hộp", "vừa nhận hàng thành công"];
+        
+        function showPopup() {
+            const randomName = names[Math.floor(Math.random() * names.length)];
+            const randomAction = actions[Math.floor(Math.random() * actions.length)];
+            document.getElementById('spName').innerText = randomName;
+            document.getElementById('spAction').innerText = randomAction + " cách đây 1 phút";
+            
+            popup.classList.add('active');
+            setTimeout(() => {
+                popup.classList.remove('active');
+            }, 4000);
+        }
+        // Chạy popup sau 5s, rồi lặp lại mỗi 15s
+        setTimeout(showPopup, 5000);
+        setInterval(showPopup, 15000);
+
+        // 4. TRACKING EVENT (Giả lập Data Layer)
+        function trackEvent(eventName) {
+            console.log("Tracking Event:", eventName);
+            // Nếu có GTM, code sẽ đẩy vào dataLayer ở đây
+            // window.dataLayer = window.dataLayer || [];
+            // window.dataLayer.push({'event': eventName});
+        }
+
+        // 5. FORM HANDLING
+        document.getElementById('checkoutForm').addEventListener('submit', function(e) {
+            // Trong thực tế, bạn sẽ không preventDefault nếu dùng Formspree trực tiếp
+            // Nhưng để demo UX, ta thông báo
+            // e.preventDefault(); 
+            // alert('Cảm ơn! Đơn hàng đã được ghi nhận.');
+            trackEvent('Lead_Submit_Form');
+        });
+    </script>
 </body>
 </html>
