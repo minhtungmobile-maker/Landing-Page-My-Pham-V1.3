@@ -1,0 +1,91 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mỹ phẩm cao cấp VMGS-HSTAI 777</title>
+  <meta name="description" content="Mỹ phẩm cao cấp chuẩn quốc tế – dưỡng da, chống lão hóa, bảo chứng chất lượng toàn cầu.">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <h1>Vẻ đẹp tinh tế – Đẳng cấp vượt thời gian</h1>
+    <p>Mỹ phẩm cao cấp chuẩn quốc tế, dành riêng cho làn da quý phái.</p>
+    <a href="#order" class="cta">Đặt hàng ngay</a>
+    <div class="trust">Hơn 10.000 khách hàng VIP tin dùng</div>
+  </header>
+
+  <!-- Problem → Solution -->
+  <section class="problem">
+    <h2>Làn da lão hóa, khô ráp?</h2>
+    <p>Nếu không xử lý, bạn sẽ mất đi sự tự tin và vẻ đẹp tự nhiên.</p>
+    <h3>Giải pháp: Mỹ phẩm VMGS-HSTAI 777</h3>
+  </section>
+
+  <!-- Proof -->
+  <section class="proof">
+    <h2>Chứng minh hiệu quả</h2>
+    <img src="assets/before-after.webp" alt="Trước và sau khi dùng sản phẩm">
+    <p>Được chứng nhận FDA & ISO – bảo chứng chất lượng toàn cầu.</p>
+  </section>
+
+  <!-- Product Section -->
+  <section class="product">
+    <h2>Sản phẩm cao cấp</h2>
+    <ul>
+      <li>Thành phần thiên nhiên tinh khiết</li>
+      <li>Công dụng: dưỡng ẩm, chống lão hóa, phục hồi da</li>
+      <li>Cách dùng: 2 lần/ngày</li>
+      <li>Phù hợp: da nhạy cảm, da khô, da lão hóa</li>
+    </ul>
+  </section>
+
+  <!-- FAQ / Objection Handling -->
+  <section class="faq">
+    <h2>Câu hỏi thường gặp</h2>
+    <p>❓ Có kích ứng không? → Không, đã kiểm nghiệm da liễu.</p>
+    <p>❓ Bao lâu có kết quả? → 14 ngày cải thiện rõ rệt.</p>
+    <p>❓ Có đổi trả không? → Cam kết hoàn tiền 30 ngày.</p>
+  </section>
+
+  <!-- Pricing -->
+  <section class="pricing">
+    <h2>Giá & Ưu đãi</h2>
+    <p>Giá gốc: 1.500.000 VNĐ</p>
+    <p>Ưu đãi hôm nay: 999.000 VNĐ</p>
+    <p>Combo 3 sản phẩm: 2.499.000 VNĐ</p>
+    <a href="#order" class="cta">Đặt hàng ngay – Ưu đãi giới hạn</a>
+  </section>
+
+  <!-- Order Form -->
+  <section id="order" class="order-form">
+    <h2>Đăng ký mua hàng</h2>
+    <form id="leadForm" method="POST" action="/api/submit">
+      <input type="text" name="name" placeholder="Họ và tên" required>
+      <input type="tel" name="phone" placeholder="Số điện thoại" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <button type="submit" class="cta">Gửi thông tin</button>
+      <p class="microcopy">Cam kết bảo mật thông tin – Hoàn tiền 100% nếu không hài lòng</p>
+    </form>
+  </section>
+
+  <!-- Final CTA -->
+  <footer class="cta-block">
+    <h2>Đẳng cấp không chỉ là lựa chọn – mà là phong cách sống.</h2>
+    <a href="#order" class="cta">Trải nghiệm độc quyền</a>
+  </footer>
+
+  <!-- Tracking Layer (ẩn, không lộ lõi) -->
+  <script>
+    // Tracking qua GTM, không hard-code logic
+    // Event tracking demo
+    document.getElementById('leadForm').addEventListener('submit', function() {
+      console.log('Lead form submitted');
+      // Gửi event tới GTM/Pixel/GA4 (ẩn backend)
+    });
+  </script>
+
+</body>
+</html>
